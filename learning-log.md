@@ -1,0 +1,9 @@
+# My Learning Log
+
+## About this Project
+I am learning git and version control to track my work
+
+## Goals 
+- Understand how GIT commit works
+- Learn branching and merging
+- Push my work to GitHub
