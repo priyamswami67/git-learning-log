@@ -7,3 +7,6 @@ I am learning git and version control to track my work
 - Understand how GIT commit works
 - Learn branching and merging
 - Push my work to GitHub
+
+## What I Learned Today
+- Git tracks changes to files over time
